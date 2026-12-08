@@ -4,7 +4,7 @@
 import { ok, notFound, WixRouterSitemapEntry } from 'wix-router';
 import { fetch } from 'wix-fetch';
 
-const BASE = 'https://raw.githubusercontent.com/giles-code/Lunis-Training-Catalogue/main/dist';
+const BASE = 'https://raw.githubusercontent.com/Lunis-Partners/Lunis-Training-Catalogue/main/dist';
 const get = async (rel) => {
   const r = await fetch(`${BASE}/${rel}`, { method: 'get' });
   return r.ok ? r.json() : null;

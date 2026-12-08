@@ -4,7 +4,7 @@
 import wixData from 'wix-data';
 import { fetch } from 'wix-fetch';
 
-const SITE_JSON = 'https://raw.githubusercontent.com/giles-code/Lunis-Training-Catalogue/main/dist/site.json';
+const SITE_JSON = 'https://raw.githubusercontent.com/Lunis-Partners/Lunis-Training-Catalogue/main/dist/site.json';
 const OPTS = { suppressAuth: true };
 const CHUNK = 500; // bulkSave accepts up to 1000 items per call
 

@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://github.com/giles-code/lunis-training-catalogue/schema/entry.schema.json",
+  "$id": "https://github.com/Lunis-Partners/lunis-training-catalogue/schema/entry.schema.json",
   "title": "Lunis Training catalogue entry: programme or module (v3, November 2026)",
   "description": "Fields at the top of each file in programmes/ and modules/. Written sections below the fields, in this order: Aim and Purpose; What It Covers (optional, programmes); Intended Audience (bullets); Learning Objectives (bullets); Syllabus (bullets, modules); Structure and Format; Useful Prior Knowledge and Experience; Materials (optional); Core Reading (bullets); Modules Intro (optional, programmes). Modules leaving Intended Audience, Prior Knowledge, Core Reading, level or deliveryFormat blank take them from their first programme.",
   "type": "object",

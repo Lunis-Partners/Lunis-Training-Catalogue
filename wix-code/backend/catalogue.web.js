@@ -5,7 +5,7 @@ import { webMethod, Permissions } from 'wix-web-module';
 import { fetch } from 'wix-fetch';
 
 // Points at main once catalogue-v2 is merged. Until then use .../catalogue-v2/dist
-const BASE = 'https://raw.githubusercontent.com/giles-code/Lunis-Training-Catalogue/main/dist';
+const BASE = 'https://raw.githubusercontent.com/Lunis-Partners/Lunis-Training-Catalogue/main/dist';
 const CACHE_MS = 5 * 60 * 1000;
 const cache = new Map();
 
